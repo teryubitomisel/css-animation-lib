@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><title>CSS Animation Library</title>
+<style>*{margin:0;box-sizing:border-box}body{font-family:system-ui;background:#111;color:#fff;padding:2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1.5rem;margin-top:1.5rem}
+.demo{background:#1a1a1a;border-radius:8px;padding:1.5rem;text-align:center;cursor:pointer}
+.demo:hover .box{animation-play-state:running}.box{width:40px;height:40px;background:#646cff;border-radius:4px;margin:0 auto 0.8rem;animation-play-state:paused}
+.bounce .box{animation:bounce 1s infinite}
+.spin .box{animation:spin 1s linear infinite}
+.pulse .box{animation:pulse 1.5s infinite}
+.shake .box{animation:shake 0.5s infinite}
+.fade .box{animation:fade 2s infinite}
+.slide .box{animation:slide 1s infinite alternate}
+.grow .box{animation:grow 1s infinite alternate}
+.flip .box{animation:flip 1.5s infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.2);opacity:0.7}}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes fade{0%,100%{opacity:1}50%{opacity:0.2}}
+@keyframes slide{from{transform:translateX(-20px)}to{transform:translateX(20px)}}
+@keyframes grow{from{transform:scale(0.8)}to{transform:scale(1.2)}}
+@keyframes flip{0%{transform:perspective(200px) rotateY(0)}100%{transform:perspective(200px) rotateY(360deg)}}
+</style></head><body><h1>CSS Animation Library</h1><p>Hover to preview</p>
+<div class="grid">
+<div class="demo bounce"><div class="box"></div><small>Bounce</small></div>
+<div class="demo spin"><div class="box"></div><small>Spin</small></div>
+<div class="demo pulse"><div class="box"></div><small>Pulse</small></div>
+<div class="demo shake"><div class="box"></div><small>Shake</small></div>
+<div class="demo fade"><div class="box"></div><small>Fade</small></div>
+<div class="demo slide"><div class="box"></div><small>Slide</small></div>
+<div class="demo grow"><div class="box"></div><small>Grow</small></div>
+<div class="demo flip"><div class="box"></div><small>Flip</small></div>
+</div></body></html>
